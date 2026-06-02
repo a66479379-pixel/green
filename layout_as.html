@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>레이아웃 플렉스 박스</title>
+  <style>
+     /* --------------------------default_setting-------------------------- */
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+     /* -------------------------- box_A -------------------------- */
+     .box_A{
+      /* width: 1070px; */
+      margin: 0 auto;
+      background-color: #ccc;
+      display: flex;
+      justify-content: space-between;
+      /* 자식들을 옆으로 배치하고 싶을때 부모한테 display: flex / 가운데보낼 때도 부모한테 justify-content: center; 수평으로=justify-content: space-between;=여백을 사이사이에 똑같이 나눠 주겠다*/
+     }
+     .box_A div{
+      width: 260px; height: 260px;
+      border: 1px solid black; box-sizing: border-box;
+     }
+
+     /* -------------------------- box_B -------------------------- */
+     .box_B{
+      width: 1070px;
+      /* height: 1070px; */
+      margin: 50px auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      background-color: #ccc;
+      /* justify-content: space-evenly; 양쪽에도 여백 사이사이 여백이랑 똑같이 나눠서 생김*/
+      /* justify-content: space-around; 양쪽에도 여백 반나눠서 생김*/
+      /* align-content: space-between; */
+      /* 수직으로 align-content: space-between;대신 높이 잡아줘야함-잘안씀,주로 높이주기 힘들어서 자식한테 margin-bottom: 10px;주로 줌 */
+      /* 자식 사이즈. 박스 사이즈 상관없이 부모 크기에 맞춰 무조건 자식을 옆으로 보내는게 목적 */
+    }
+     .box_B div{
+      width: 260px; height: 260px;
+      border: 1px solid black; box-sizing: border-box;
+      margin-bottom: 10px;
+     }
+
+     /* -------------------------- box_C -------------------------- */
+     .box_C{
+      width: 100%; height: 100vh;
+      background-color: rgba(0,0,0,0.5);
+      /* position: absolute;
+      top: 0; left: 0; 브라우저 기준으로 움직이는 게 앱솔루트, 브라우저 부모를 다른 부모로 바꾸고 싶을 때 릴레이티브를 바꾸고 싶은 부모에게 주기*/
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      /* display: flex;
+      justify-content: center;
+      align-items: center;가운데 정렬 박스 */
+     }
+     .box_C .login_box{
+      width: 500px; height: 500px;
+      background-color: white;
+     }
+     
+     /* -------------------------- box_D -------------------------- */
+     .box_D{
+      width: 620px;
+      height: 800px;
+      margin: 50px auto;
+      background-color: #ccc;
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      /* justify-content: space-between; flex-direction: column;세로로 바꿨기 때문에 얼라인으로 여백줘야함*/
+      align-content: space-between;
+     }
+     .box_D div{
+      width: 200px;
+      border: 1px solid black; box-sizing: border-box;
+      margin-bottom: 10px;
+     }
+     .box_D div:nth-child(1){height: 150px;}
+     .box_D div:nth-child(2){height: 250px;}
+     .box_D div:nth-child(3){height: 350px;}
+     .box_D div:nth-child(4){height: 150px;}
+     .box_D div:nth-child(5){height: 250px;}
+     .box_D div:nth-child(6){height: 150px;}
+     .box_D div:nth-child(7){height: 200px;}
+     .box_D div:nth-child(8){height: 350px;}
+     .box_D div:nth-child(9){height: 150px;}
+
+     .box_E{
+      width: 1070px;
+      background-color: #ccc;
+      margin: 0 auto;
+      display: flex;
+     }
+     .box_E div{
+      height: 200px;
+      border: 1px solid black; box-sizing: border-box;
+      flex-grow: 1;
+      /* flex-grow: 1;=부모 위드 100%에 자식들이 사이즈를 1:1:1로 나눠 가져간다는 의미,주로 커터값없을때 자주 쓰임 */
+     }
+     .box_E div:nth-child(1){flex-grow: 3;
+      order: 1;}
+      /* nth: child(1) flex-grow: 3;=부모 위드 100%에 일번 자식만 사이즈를 3으로 가져간다는 의미,주로 커터값없을때 자주 쓰임 */
+      .box_E div:nth-child(5){order: -1;}
+      .box_E div:nth-child(3){order: -2;}
+      /* .box_E div:nth-child(5){order: -1;}오더값은 기본적으로 0가지고 있음 순서를 마이너스로 왼쪽, 플러스로 오른쪽 가게 해줌*/
+      .box_F{
+        width: 1070px;
+        background-color: #ccc;
+        margin: 50px auto;
+        display: flex;
+        flex-wrap: wrap;
+        /* flex-wrap: wrap;은 기본적으로 nowrap이라서 wrap주면 자식들 사이즈 보장됨 */
+        gap: 10px;
+        /* gap: 10px;=부모한테줘야하고 위,아래 말고 상자들 사이의 여백임 */
+        gap: 20px 10px;
+        /* gap: 20px 10px;=사이여백10이고 상자 위 아래 사이에20 주는 거임 */
+      }
+      .box_F div{
+        width: 260px; height: 260px;
+        border: 1px solid black; box-sizing: border-box;
+      }
+    </style>
+    </head>
+
+  <body>
+    <section class="box_A">
+      <div>box01</div>
+      <div>box02</div>
+      <div>box03</div>
+      <div>box04</div>
+    </section>
+    <section class="box_B">
+      <div>box01</div>
+      <div>box02</div>
+      <div>box03</div>
+      <div>box04</div>
+      <div>box05</div>
+      <div>box06</div>
+      <div>box07</div>
+      <div>box08</div>
+      <div>box09</div>
+    </section>
+    <section class="box_C">
+      <div class="login_box">
+        로그인정보
+      </div>
+    </section>
+    <section class="box_D">
+      <div>box01</div>
+      <div>box02</div>
+      <div>box03</div>
+      <div>box04</div>
+      <div>box05</div>
+      <div>box06</div>
+      <div>box07</div>
+      <div>box08</div>
+      <div>box09</div>
+    </section>
+    <section class="box_E">
+      <div>box01</div>
+      <div>box02</div>
+      <div>box03</div>
+      <div>box04</div>
+      <div>box05</div>
+      <div>box06</div>
+      <div>box07</div>
+      <div>box08</div>
+    </section>
+    <section class="box_F">
+      <div>box01</div>
+      <div>box02</div>
+      <div>box03</div>
+      <div>box04</div>
+      <div>box05</div>
+      <div>box06</div>
+      <div>box07</div>
+      <div>box08</div>
+    </section>
+  </body>
+  <!-- 플렉스랑 플롯 둘다 병행해서 쓸 줄 알아야함 -->
+  </html>

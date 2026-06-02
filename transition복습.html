@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+     /* --------------------------default_setting-------------------------- */
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+    img{width: 100%; height: auto;}
+     /* -------------------------- transition -------------------------- */
+     div{
+      width: 200px; height: 200px;
+      border: 1px solid black;
+      text-align: center;
+      line-height: 200px;
+      margin: 50px;
+      float: left;
+      cursor: pointer;
+     }
+
+     .box01{}
+     .box011{
+      margin: 0;
+      border: none;
+      background-color: yellow;
+      /* transition-property: background-color; 
+      transition-duration: 0.3s; */
+      transition: background-color 0.3s;}
+     .box01:hover .box011{
+      background-color: blue;
+     }
+
+
+      .box02{
+      width: 200px;
+      height: 200px;
+      animation: ani_01 3s infinite;
+      /* appearance: 0; */
+      /* padding: 0;  */
+    }
+    @keyframes ani_01{
+      0%{background-color: yellow;}
+      50%{background-color: yellowgreen;}
+      100%{background-color: yellow;}
+    }
+    .box022{
+      transition-property: height;
+      transition-duration: 0.3s;
+      /* transition-delay: 0.2s; */
+      margin: 0;
+      border: none;
+    }
+      .box02:hover .box022{
+        height: 400px;
+      }
+
+      .box03{overflow: hidden;}
+      .box033{
+        margin: 0;
+        border: none;
+        transition: all 0.3s;
+        background-color: yellow;color: red;
+      }
+      .box03:hover .box033{
+        transform: translateY(-200px); 
+      }
+      
+      .box04{
+        transition: all 0.3s;
+        width: 200px; height: 200px;
+      }
+      .box044{
+        margin: 0;
+        border: none;
+        background-size: cover;
+        background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천1.jpg);
+        transition: all 0.3s;animation: ani_02 3s infinite;
+      }
+      @keyframes ani_02{
+        0%{border-radius: 0%;}
+        50%{border-radius: 50%;}
+        100%{border-radius: 0%;}
+      }
+      .box04:hover {
+        transform: translateY(-30px);
+      }
+      .box04:hover .box044{
+        animation: ani_02 3s infinite;
+        background-image: url(./animation/UI경쟁사_옷_이미지/0-2세추천4.PNG);
+      }
+
+       .box05{
+        overflow: hidden;
+       }
+        .box055_img{
+          margin: 0;
+          border: none;
+          transition: all 0.3s;
+        }
+        .box05:hover .box055_img{
+          transform: scale(1.1);
+        }
+
+        .box06{
+          background-image: url(./images/img_01.jpg);
+          position: relative;
+          overflow: hidden;
+        }
+        .box06 .box066{
+          margin: 0;
+          border: none;
+          position: absolute;
+          background-color: rgba(0,0,0,0.3);
+          transition: all 0.3s;
+          bottom: 200px;
+          color: white;
+        }
+        .box06:hover .box066{
+          bottom: 0;
+        }
+    </style>
+    </head>
+  <body>
+    <div class="box01"><div class="box011">box_text</div></div>
+    <div class="box02"><div class="box022">box_text</div></div>
+    <div class="box03">이미지<div class="box033">box_text</div></div>
+    <div class="box04"><div class="box044">box_text</div></div>
+    <div class="box05"><img class="box055_img" src="./animation/UI경쟁사_옷_이미지/0-2세_추천1.jpg" alt="이미지"></div>
+    <div class="box06"><div class="box066">box_text</div></div>
+    <div class="box07"><div class="box077">box_text</div></div>
+    <div class="box08"><div class="box088">box_text</div></div>
+    <div class="box09"><div class="box099">box_text</div></div>
+    <div class="box10"><div class="box1010">box_text</div></div>
+    <div class="box11"><div class="box1111">box_text</div></div>
+  </body>
+  </html>

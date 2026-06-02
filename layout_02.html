@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>layout_02</title>
+  <style>
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+     /* --------------------------default_setting-------------------------- */
+      /* -------------------------- common -------------------------- */
+      .mb{
+        margin-bottom: 50px;
+      }
+      /* -------------------------- wrap -------------------------- */
+      .wrap{
+        width: 1070px;
+        margin: 0 auto;
+      }
+      .wrap .box_01{
+        /* background-color: #ccc; */
+        /* margin-bottom: 50px; */
+        overflow: hidden;
+      }
+      .wrap .box_01 .box_011{
+        width: 530px; height: 200px;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+      }
+      .wrap .box_01 .box_012,
+      .wrap .box_01 .box_013{
+        width: 260px; height: 200px;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+      }
+      .wrap .box_01 .box_012{
+        margin: 0 10px;
+      }
+
+      /* .wrap .box_02{
+        background-color: #ccc;
+        margin-bottom: 50px;
+      } */
+       .wrap .box_02{
+        overflow: hidden;
+       }
+       .wrap .box_02 .box_02_left,
+       .wrap .box_02 .box_02_right{
+        width: 530px; height: 530px;
+        background-color: #ccc;
+        float: left;
+       }
+       .wrap .box_02 .box_02_left{margin-right: 10px;}
+       .wrap .box_02 .box_02_right div{
+        width: 260px; height: 260px;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+       }
+       .wrap .box_02 .box_02_right .box_02_r1,
+       .wrap .box_02 .box_02_right .box_02_r2{margin-bottom: 10px;}
+       /* .wrap .box_02 .box_02_right .box_02_r1,
+       .wrap .box_02 .box_02_right .box_02_r3{margin-right: 10px;} */
+       .wrap .box_02 .box_02_right div:nth-child(2n-1) {margin-right: 10px;}
+       /* (2n-1)=홀수 번호 자식들을 묶을수 있음
+       (2n)=짝수 번호자식들을 묶을 수 있음 */
+       .wrap .box_03{
+        overflow: hidden;
+       }
+       .wrap .box_03 .box_03_left,
+       .wrap .box_03 .box_03_right{
+        width: 530px; height: 530px;
+        background-color: #ccc;
+        float: left;
+       }
+       .wrap .box_03 .box_03_left{margin-right: 10px;}
+       .wrap .box_03 .box_03_right .box_03_rtop,
+       .wrap .box_03 .box_03_right .box_03_rbot{
+        overflow: hidden;
+       }
+        .wrap .box_03 .box_03_right .box_03_rtop{margin-bottom: 10px;}
+        .wrap .box_03 .box_03_right .box_03_rtop div,
+        .wrap .box_03 .box_03_right .box_03_rbot div{
+          width: 260px; height: 260px;
+          border: 1px solid black; box-sizing: border-box;
+          float: left;
+        }
+        .wrap .box_03 .box_03_right div div:first-child,
+        .wrap .box_03 .box_03_right div div:first-child{margin-right: 10px;}
+
+        .wrap .box_04{
+          overflow: hidden;
+          background-color: #ccc;
+        }
+        .wrap .box_04>div{
+          width: 530px; height: 530px;
+          background-color: #333;
+          float: left;
+        }
+        .wrap .box_04 .box_04_left{margin-right: 10px;}
+        .wrap .box_04 .box_04_right div{
+          overflow: hidden;
+        }
+        .wrap .box_04 .box_04_right div div{
+          width: 170px; height: 170px;
+          background-color: #eee;
+          float: left;
+        }
+        .wrap .box_04 .box_04_right .box_04_rm{
+          margin: 10px 0;
+        }
+        .wrap .box_04 .box_04_right div div:nth-child(2){
+          margin: 0 10px;
+        }
+         /* -------------------------- wrap best ------------------------- */
+         #btn_best{display: none;}
+         #btn_best ~ .best .best_bottom{display: none;}
+         #btn_best:checked ~ .best .best_bottom{display: block;}
+         
+         #btn_best ~ .best .best_btn .open{display: block;}
+         #btn_best ~ .best .best_btn .close{display: none;}
+
+         #btn_best:checked ~ .best .best_btn .open{display: none;}
+         #btn_best:checked ~ .best .best_btn .close{display: block;}
+
+         /* .best{
+          background-color: #ccc;
+         } */
+         .best .best_top,
+         .best .best_bottom {
+          background-color: #eee;
+          overflow: hidden;
+          margin-bottom: 10px;
+         }
+         /* .best .best_top{margin-bottom: 10px;} */
+         .best .best_top div,
+         .best .best_top div img,
+         .best .best_bottom div{
+          width: 260px; height: 260px;
+          /* border: 1px solid black; box-sizing: border-box; */
+          float: left;
+          margin-right: 10px;
+         }
+         .best .best_top div:last-child,
+         .best .best_bottom div:last-child{margin-right: 0;}
+         /* =.best div div:last-child{margin-right: 0;} */
+         /* .best .best_btn{} */
+         .best .best_btn label{
+          display: block;
+          width: 170px; height: 40px;
+          background-color: aliceblue;
+          color: black;
+          text-align: center;
+          line-height: 40px;
+          margin: 5px auto;
+          cursor: pointer;
+         }
+         /* ------------------------ wrap instar 01 ---------------------- */
+         /* .instar_01{} */
+         .instar_01 ul{
+          width: 890px; height: ;
+          margin: 0 auto;
+          background-color: #ccc;
+          overflow: hidden;
+         }
+         .instar_01 ul li{
+          width: 170px; height: 170px;
+          border: 1px solid black; box-sizing: border-box;
+          float: left;
+          margin-right: 10px;
+         }
+         .instar_01 ul li:nth-child(5n){margin-right: 0;}
+         .instar_01 ul li.mb10{margin-bottom: 10px;}
+         /* li생략하고 .mb10만 써도됨 */
+         /* ------------------------ wrap instar 02 ---------------------- */
+         .instar_02{
+          width: 1080px;
+          overflow: hidden;
+          background-color: #ccc;
+          margin: 0 auto;
+         }
+         .instar_02 li{
+          width: 90px; height: 90px;
+          border: 1px solid black; box-sizing: border-box;
+          float: left;
+         }
+    </style>
+    </head>
+  <body>
+    <div class="wrap">
+      <section class="box_01 mb">
+        <div class="box_011">box_011</div>
+        <div class="box_012">box_012</div>
+        <div class="box_013">box_013</div>
+      </section>
+      <section class="box_02 mb">
+        <div class="box_02_left">box_02_left</div>
+        <div class="box_02_right">
+          <div class="box_02_r1">box_02_r1</div>
+          <div class="box_02_r2">box_02_r2</div>
+          <div class="box_02_r3">box_02_r3</div>
+          <div class="box_02_r4">box_02_r4</div>
+        </div>
+      </section>
+      <section class="box_03 mb">
+        <div class="box_03_left">box_03_left</div>
+        <div class="box_03_right">
+          <div class="box_03_rtop">
+            <div>box_03_rtop_01</div>
+            <div>box_03_rtop_02</div>
+          </div>
+          <div class="box_03_rbot">
+            <div>box_03_rbot_01</div>
+            <div>box_03_rbot_02</div>
+          </div>
+        </div>
+      </section>
+      <section class="box_04 mb">
+        <div class="box_04_left">box_04_left</div>
+        <div class="box_04_right">
+          <div class="box_04_rt">
+          <div>box_04_r1</div>
+          <div>box_04_r2</div>
+          <div>box_04_r3</div>
+          </div>
+          <div class="box_04_rm ">
+          <div>box_04_r4</div>
+          <div>box_04_r5</div>
+          <div>box_04_r6</div>
+          </div>
+          <div class="box_04_rb">
+          <div>box_04_r7</div>
+          <div>box_04_r8</div>
+          <div>box_04_r9</div>
+          </div>
+      </section>
+      <input type="checkbox" id="btn_best">
+      <section class="best">
+        <div class="best_top">
+          <div><img src="./images/australia.jpg" alt="aus"></div>
+          <div>best02</div>
+          <div>best03</div>
+          <div>best04</div>
+        </div>
+        <div class="best_bottom">
+          <div>best05</div>
+          <div>best06</div>
+          <div>best07</div>
+          <div>best08</div>
+        </div>
+        <div class="best_btn">
+          <label for="btn_best" class="open">더보기</label>
+          <label for="btn_best" class="close">접기</label>
+        </div>
+      </section>
+      <section class="instar_01">
+        <ul>
+          <li class="mb10">in_0101</li>
+          <li class="mb10">in_0102</li>
+          <li class="mb10">in_0103</li>
+          <li class="mb10">in_0104</li>
+          <li class="mb10">in_0105</li>
+          <li>in_0106</li>
+          <li>in_0107</li>
+          <li>in_0108</li>
+          <li>in_0109</li>
+          <li>in_0110</li>
+        </ul>
+      </section>
+    </div>
+    <!-- /* --------- wrap --------- */ -->
+     <!-- 1080쓰려면 wrap밖에서 해야함 -->
+      <ul class="instar_02">
+        <li>in_0101</li>
+        <li>in_0102</li>
+        <li>in_0103</li>
+        <li>in_0104</li>
+        <li>in_0105</li>
+        <li>in_0106</li>
+        <li>in_0107</li>
+        <li>in_0108</li>
+        <li>in_0109</li>
+        <li>in_0110</li>
+        <li>in_0111</li>
+        <li>in_0112</li>
+        <li>in_0101</li>
+        <li>in_0102</li>
+        <li>in_0103</li>
+        <li>in_0104</li>
+        <li>in_0105</li>
+        <li>in_0106</li>
+        <li>in_0107</li>
+        <li>in_0108</li>
+        <li>in_0109</li>
+        <li>in_0110</li>
+        <li>in_0111</li>
+        <li>in_0112</li>
+      </ul>
+  </body>
+  </html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>컨텐츠_menu03</title>
+  <style>
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    /* 윙배너 세트임 */
+    #chk_wing{display: none;}
+    #chk_wing ~ .wing_box .wing_banner{display: none;}
+    #chk_wing:checked ~ .wing_box .wing_banner{display: block;}
+
+    #chk_wing ~ .wing_box .btn_open{display: block;}
+    #chk_wing ~ .wing_box .btn_close{display: none;}
+
+    #chk_wing:checked ~ .wing_box .btn_open{display: none;}
+    #chk_wing:checked ~ .wing_box .btn_close{display: block;}
+
+    .wing_box {
+      /* width: 350px; */
+      height: 100vh;
+      /* 100vh가 전체잡힘 height100%=컨텐츠높이만큼잡힘*/
+      /* background-color: #ccc; */
+      position: fixed;
+      right: 0; top: 0;
+    }
+    .wing_box label{
+      width: 50px; height: 50px;
+      border: 1px solid black; box-sizing: border-box;
+      text-align: center;
+      line-height: 50px;
+      float: left;
+    }
+    .wing_box .wing_banner{
+      width: 300px; height: 100vh;
+      border: 1px solid black; box-sizing: border-box;
+      float: left;
+    }
+    /* ------------------------------notice_box--------------------------- */
+    /* #chk_01:checked ~ .notice_box .sheet_box .sheet_01{display: block;}
+    #chk_01:checked ~ .notice_box .sheet_box .sheet_02{display: none;}
+    #chk_01:checked ~ .notice_box .sheet_box .sheet_03{display: none;}
+
+    #chk_02:checked ~ .notice_box .sheet_box .sheet_01{display: none;}
+    #chk_02:checked ~ .notice_box .sheet_box .sheet_02{display: block;}
+    #chk_02:checked ~ .notice_box .sheet_box .sheet_03{display: none;}
+
+    #chk_03:checked ~ .notice_box .sheet_box .sheet_01{display: none;}
+    #chk_03:checked ~ .notice_box .sheet_box .sheet_02{display: none;}
+    #chk_03:checked ~ .notice_box .sheet_box .sheet_03{display: block;} */
+    /* 체크박스 레디오라서 무조건 하나는 선택되기때문에 */
+    #chk_01, #chk_02, #chk_03{display: none;}
+    #chk_01:checked ~ .notice_box .sheet_box .sheet_01{display: block;}
+    #chk_02:checked ~ .notice_box .sheet_box .sheet_02{display: block;}
+    #chk_03:checked ~ .notice_box .sheet_box .sheet_03{display: block;}
+
+    #chk_01:checked ~ .notice_box .label_box label:nth-child(1),
+    #chk_02:checked ~ .notice_box .label_box label:nth-child(2),
+    #chk_03:checked ~ .notice_box .label_box label:nth-child(3){background-color: yellow;}
+    .notice_box{
+      width: 500px; height: 500px;
+      /* border: 1px solid black; */
+    }
+    .notice_box .label_box{
+      overflow: hidden;
+      /* height: 50px;도 가능하지만 높이 못 잡을 때도 있으니 히든주기 */
+    }
+    .notice_box .label_box label{
+      display: block;
+      width: 100px; height: 50px;
+      background-color: #ccc;
+      border-radius: 10px 10px 00;
+      text-align: center;
+      line-height: 50px;
+      float: left;
+    }
+    .notice_box .sheet_box div{
+      width: 500px; height: 450px;
+      background-color: yellow;
+      font-size: 32px;
+      text-align: center;
+      line-height: 450px;
+      display: none;
+    }
+    </style>
+    </head>
+
+  <body>
+    <!-- 윙배너 -->
+     <input type="checkbox" id="chk_wing">
+    <aside class="wing_box">
+      <label for="chk_wing" class="btn_open">열기</label>
+      <label for="chk_wing" class="btn_close">닫기</label>
+        <div class="wing_banner">wing_banner</div>
+    </aside> 
+    <input type="radio" name="notice" id="chk_01" checked>
+    <input type="radio" name="notice" id="chk_02">
+    <input type="radio" name="notice" id="chk_03">
+    <section class="notice_box">
+      <div class="label_box">
+        <label for="chk_01">공지사항</label>
+        <label for="chk_02">오시는 길</label>
+        <label for="chk_03">QnA</label>
+      </div><!-- label_box -->
+      <div class="sheet_box">
+        <div class="sheet_01">공지사항 sheet</div>
+        <div class="sheet_02">오시는 길 sheet</div>
+        <div class="sheet_03">QnA sheet</div>
+      </div>
+    </section><!-- notice_box -->
+  </body>
+  </html>

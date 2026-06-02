@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>플롯예제02</title>
+  <style>
+    * {margin: 0; padding: 0;}
+    .header, footer{
+      width: 1000px; height: 200px;
+      background: #ccc;
+      margin: 0 auto;
+      text-align: center;
+      line-height: 200px;
+    }
+    .wrap{
+      width: 1000px; 
+      /* height: 500px; */
+      background-color: yellowgreen;
+      margin: 30px auto;
+      /* overflow: hidden; */
+    }
+    .wrap .aside{
+      width: 250px; height: 500px;
+      border: 1px solid black; box-sizing: border-box;
+      float: left;
+      /* margin-right: 30px; */
+    }
+    .wrap .content{
+      /* width: 720px; */
+      width: calc(1000px - 250px - 30px);
+      /* 여백 계산할 때 calc사용 */
+      height: 500px;
+      border: 1px solid black; box-sizing: border-box;
+      /* float: left; */
+      float: right;
+    }
+    /* 나란히 두고싶은 곳에 모두 float 써줘야함 */
+    .wrap::after{
+      content: '';
+      display: block;
+      clear: both;
+    }
+    /* ::after이벤트로 인해 발생
+    content: '';
+    display:block; -> wrap 뒤에 줄삽입
+    overflow 칠 수 없는 상황 메뉴에서 하위 메뉴가 내려와야 할 때 floa오류 해결법
+    .footer{
+      clear: both;
+    } */
+    </style>
+    </head>
+  <body>
+    <header class="header">
+      <h1>header</h1>
+    </header>
+    <div class="wrap">
+      <aside class="aside">
+        <h3>menu</h3>
+        <div class="hera"></div>
+        <!-- .hera = <div class="hera"></div> -->
+         <!-- aside.hera = <aside class="hera"></aside> -->
+      </aside>
+      <div class="content">
+        <h3>content</h3>
+      </div>
+    </div>
+    <footer class="footer">
+      <h1>footer</h1>
+    </footer>
+  </body>
+  </html>

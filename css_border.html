@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스타일_테두리</title>
+  <style>
+*{margin: 0; padding: 0;}
+    div{
+    width: 300px; height: 300px;
+    background-color: #eee;
+    margin: 10px;
+    float: left;
+    text-align: center;
+    line-height: 300px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    }
+
+    .box_01{
+      border-style: dashed;
+      /* dot,dashed는 여성스러운 느낌,실선은 남성 */
+      border-color: green;
+    }
+    .box_02{
+      border-style: double;
+      /* (비추) */
+    }
+    .box_03{
+      border-width: 5px;
+      border-top-style: dashed;
+      border-left-style: dotted;
+      border-bottom-style: double;
+      border-right-style: solid;
+    }
+    /* 따로 넣고 싶으면 위치주면 됨 */
+    .box_04{
+      border-top: 5px double blue;
+      border-bottom: 5px double blue;
+    }
+    /* 위드,스타일,컬러 순으로 종합명령어 줌*/
+    .box_05{
+      border: 1px solid #ccc;
+    }
+
+    /* ----------------------- radius(반지름=동그라미 원형 만들때 radius사용) ----------------------*/
+    .box_06{
+      border-radius: 30px;
+    }
+    /* .box_07{
+      border-radius: 150px;
+      50%로 줘도 됨
+    } */
+    .box_07:hover{
+     border-radius: 50%;
+    }
+    .box_08{
+      border-radius: 0 30px 0 30px;
+      /* 시계방향으로 왼위,오위,오아래,왼아래 순으로 들어감 */
+    }
+    .box_09{
+      border-radius: 30px 30px 0 0;
+    }
+    .box_10{
+      box-shadow: 10px 10px 10px #ccc;
+      /* 가로옵셋 세로옵셋 블러 컬러 순 왼쪽이나 위쪽으로 주고 싶을땐 -마이너스 활용 */
+      color: white;
+      font-size: 50px;
+      text-shadow: 1px 1px 1px black;
+    }
+  </style>
+</head>
+<body>
+  <div class="box_01">box_01</div>
+  <div class="box_02">box_02</div>
+  <div class="box_03">box_03</div>
+  <div class="box_04">box_04</div>
+  <div class="box_05">box_05</div>
+  <br><br><br>
+  <div class="box_06">box_06</div>
+  <div class="box_07">box_07</div>
+  <div class="box_08">box_08</div>
+  <div class="box_09">box_09</div>
+  <div class="box_10">box_10</div>
+</body>
+</html> 

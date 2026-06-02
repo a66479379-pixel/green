@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+    * {margin: 0; padding: 0;}
+    .box_01, .box_02{
+      width: 1070px;
+      /* height: 260px; */
+      background-color: #ccc;
+      margin: 50px auto;
+      overflow: hidden;
+    }
+    /* float 오류 해결법
+    1)부모에 height 적기
+    2)부모에 height 적지 않을때 overflow: hidden; 사용해서 float 오류 해결 */
+    .box_01 div, .box_02 div{
+      width: 260px; height: 260px;
+      border: 1px solid black; box-sizing: border-box;
+      float: left;
+      margin-right: 10px;
+    }
+    .box_01 div:last-child, .box_02 div:last-child{margin-right: 0px;}
+    /* 공통으로 속성 적용할 때 ,반점 사용 */
+    </style>
+    </head>
+  <body>
+    <section class="box_01">
+      <div>box_011</div>
+      <div>box_012</div>
+      <div>box_013</div>
+      <div>box_014</div>
+    </section>
+    <section class="box_02">
+      <div>box_021</div>
+      <div>box_022</div>
+      <div>box_023</div>
+      <div>box_024</div>
+    </section>
+  </body>
+  </html>

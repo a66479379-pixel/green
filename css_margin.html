@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>마진 연습</title>
+  <style>
+    *{margin: 0; padding: 0;}
+    /* 브라우저가 주는 기본 여백을 제거하기 위해 모든 요소에 * margin: 0;과 padding: 0;을 적용했습니다. 이렇게 하면 브라우저가 기본적으로 제공하는 여백이 제거되어, 요소들이 페이지의 가장자리까지 확장됩니다. 이후에 필요한 여백은 margin 속성을 사용하여 개별적으로 설정할 수 있습니다. */
+
+    section{
+      width: 1000px; height: 250px;
+      background-color: yellow;
+      /* margin-left: 50px;
+      margin-bottom: 50px; */
+      /*= margin: 0 0 50px 50px; */
+      margin: 50px auto;
+      /* 박스(블럭) 태그의 가운데 정렬=(전체 창크기-내 컨텐츠 크기)*2, 섹션 박스 크기 줘야함, 박스 크기 %쓰지말고 px로 줘야함. 이 방법 뿐임 */
+    }
+
+    div{
+      width: 200px; height: 200px;
+      float: left;
+      background-color: #ccc;
+      text-align: center;
+      line-height: 200px;
+    }
+
+    .box_01 div{
+      padding: 20px; box-sizing: border-box;
+      margin: 10px;
+    }
+
+    .box_02 div{
+      margin: 20px;
+    }
+
+    .box_03 div{
+      margin: 20px 10px;
+      /* 위아래 20px, 좌우 10px 들어감*/
+    }
+    .box_03 .box_031{
+      margin-left: 20px;
+    }
+
+    .box_04 div{
+      margin: 10px 20px 30px;
+      /* 위 10px, 좌우 20px, 아래 30px 들어감 */
+    }
+
+    .box_05 div{
+      margin: 10px 20px 30px 40px;
+      margin: 10px 0 0 10px;
+      /* 시계방향: 위 10px, 오른쪽 20px, 아래 30px, 왼쪽 40px 들어감 */
+    }
+
+  </style>
+</head>
+<body>
+  <section class="box_01">
+    <div>마진연습_01</div>
+    <div>마진연습_02</div>
+    <div>마진연습_03</div>
+    <div>마진연습_04</div>
+  </section>
+  <section class="box_02">
+    <div>마진연습_01</div>
+    <div>마진연습_02</div>
+    <div>마진연습_03</div>
+    <div>마진연습_04</div>
+  </section>
+  <section class="box_03">
+    <div class="box_031">마진연습_01</div>
+    <div>마진연습_02</div>
+    <div>마진연습_03</div>
+    <div>마진연습_04</div>
+  </section>
+  <section class="box_04">
+    <div>마진연습_01</div>
+    <div>마진연습_02</div>
+    <div>마진연습_03</div>
+    <div>마진연습_04</div>
+  </section>
+  <section class="box_05">
+    <div>마진연습_01</div>
+    <div>마진연습_02</div>
+    <div>마진연습_03</div>
+    <div>마진연습_04</div>
+  </section>
+</body>
+</html> 

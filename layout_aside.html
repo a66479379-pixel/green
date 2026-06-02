@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스타일 백그라운드</title>
+  <style>
+     /* --------------------------default_setting-------------------------- */
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+     /* --------------------------  -------------------------- */
+     .header, .footer{
+      width: 1070px; height: 100px;
+      background-color: #ccc;
+      margin: 0 auto;
+     }
+     .wrap{
+      width: 1070px;
+      margin: 50px auto;
+      display: flex;
+      justify-content: space-between;
+     }
+     .wrap .aside{
+      width: 260px;
+      height: 500px;
+      background-color: #ccc;
+      order: -1;
+     }
+     .wrap .content{
+      /* width: calc(1070px - 260px - 10px); =위드 못잡고 여백줘야할때,부모 사이즈 줄 수 있을 때 
+      display: flex;
+      justify-content: space-between; 이런거에 따라 여백 계산해서 줘야됨 */
+      flex-grow: 1;
+      /* flex-grow: 1;=남아있는 거 본인이 다 가져가라는 의미,형제있으면 1:1 비율*/
+      height: 500px;
+      background-color: #ccc;
+      margin-left: 10px;
+     }
+    </style>
+    </head>
+  <body>
+    <header class="header">
+      <h1>header</h1>
+    </header>
+  </div>
+  <div class="wrap">
+  <div class="content">
+    <h3>content</h3>
+  </div>
+      <aside class="aside">
+        <h3>aside</h3>
+      </aside>
+    </div>
+    <footer class="footer">
+      <h1>footer</h1>
+      </footer>
+  </body>
+  </html>

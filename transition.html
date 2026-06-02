@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+     /* --------------------------default_setting-------------------------- */
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+    img{width: 100%; height: auto;}
+     /* -------------------------- transition -------------------------- */
+    div{
+      width: 200px; height: 200px;
+      border: 1px solid black;
+      text-align: center;
+      line-height: 200px;
+      float: left;
+      margin: 50px;
+      cursor: pointer;
+    }
+
+    .box01{
+      background-color: yellow;
+      transition-property: background-color;
+      transition-duration: 0.3s;
+    }
+    /* 부드럽게 변화하려면 시간늘리기 */
+    .box01:hover {background-color: red;}
+  /* ----------color_transition----------- */
+     .box02{
+      height: 200px;
+      transition-property: height;
+      transition-duration: 0.2s;
+      transition-delay: 0.2s;
+     }
+     /* delay효과는 세련되게 집중시키는효과,width height둘다가능*/
+     .box02:hover{height: 300px;}
+  /* ----------height,width_transition----------- */
+     .box03{
+       transition-property: all;
+       /* 단일 속성이 아닌 transform과 같은 이중속성을 가진 것은 all로 속성먹이기 */
+       transition-duration: 0.2s;
+    }
+      .box03:hover{
+        transform: translateY(-10px);
+      }
+
+      .box04{
+        position: relative;
+        overflow: hidden;
+      }
+      .box04 .box044{
+        margin: 0;
+        border: none;
+        background-color: yellow;
+        position: absolute;
+        bottom: 0; left: 0;
+        transition: all 0.3s;
+      }
+      .box04:hover .box044{bottom: 20px;}
+      /* .box044:hover {bottom: 100px;} =마우스가 안따라가면 떨림현상=action부모에게 걸어야함*/
+  /* <!-- ----------move_transition----------- --> */
+       .box05{
+        background-color: yellow;
+        border-radius: 0;
+        transition: all 0.2s;
+       }
+       .box05:hover{
+        background-color: blue;
+        border-radius: 50%;
+       }
+  /* <!-- ----------radius,color_transition----------- --> */
+       .box06{
+        background-image: url(./samjin_site/samjin_img/recipe_48.png);
+        background-size: cover;
+        transition: all 0.5s;
+       }
+       .box06:hover{
+        background-image: url(./samjin_site/samjin_img/recipe_46.png);
+       }
+  /* <!-- ----------img_change_transition----------- --> */
+       .box07{
+        background-image: url(./ridge/image/choice.jpg);
+        background-size: cover;
+       }
+       .box07 .box077{
+        margin: 0;
+        border: none;
+        background-color: rgba(0,0,0,0.3);
+        color: white;
+        font-weight: bold;
+        /* opacity: 0.3;=글자까지 희미해짐=background에 색상줘야함 */
+        /* display: none; = transition 안걸림 */
+        opacity: 0;
+        transition: all 0.3s 0.2s;
+        /* 0.2초 딜레이 걸린거 */
+       }
+       .box07:hover .box077{
+        /* display: block; */
+        opacity: 1;
+       }
+  /* <!-- ----------img_background_transition----------- --> */
+       .box08{
+        position: relative;
+        background-image: url(./images/img_01.jpg);
+        background-size: cover;
+        overflow: hidden;
+      }
+       .box08 .box088{
+        margin: 0;
+        border: none;
+        background-color: rgba(255,255,255,0.5);
+        color: white;
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+        bottom: -200px;
+        transition: all 0.3s;
+       }
+       .box08:hover .box088{
+       bottom: 0;
+       /* overflow: hidden;안걸면 내려져있던 박스 올라가면서 스크롤 움직임 */
+      }
+  /* <!-- ----------img_background_up_transition----------- --> */
+       .box09{
+        overflow: hidden;
+       }
+       .box09 .box09_img{
+        margin: 0;
+        border: none;
+        width: 200px; height: 200px;
+        transition: all 0.1s;
+       }
+       .box09 .box09_img img{
+        width: 100%;
+        /* height: auto;=생략가능 */
+       }
+       .box09:hover .box09_img{
+        width: 210px; height: 210px;
+       }
+    /* ----------height,width고정_scale_transition----------- */ 
+        .box10{overflow: hidden;}
+        .box10 .box10_img{
+          margin: 0;
+          border: none;
+          transition: all 0.1s;
+        }
+        .box10:hover .box10_img{
+          transform: scale(1.1);
+        }
+    /* ----------scale_transition----------- */ 
+        .box11{overflow: hidden;}
+        .box111{
+          margin: 0;
+          border: none;
+          background-image: url(./images/img_03.jpg);
+          background-size: cover;
+          transition: all 0.2s;
+        }
+        .box11:hover .box111{
+          background-image: url(./images/img_04.jpg);
+          transform: rotateY(180deg);
+        }
+    /* ----------flip_transition----------- */ 
+    </style>
+    </head>
+  <body>
+    <div class="box01">background_color</div>
+  <!-- /* ----------color_transition----------- */ -->
+    <div class="box02">height</div>
+  <!-- /* ----------height,width_transition----------- */ -->
+    <div class="box03">move</div>
+    <div class="box04">
+     <div class="box044">move2</div>
+    </div>
+  <!-- /* ----------move_transition----------- */ -->
+    <div class="box05">box05</div>
+  <!-- ----------radius,color_transition----------- -->
+    <div class="box06">background-image</div>
+  <!-- ----------img_change_transition----------- -->
+     <div class="box07">
+      <div class="box077">box7_text</div>
+     </div>
+  <!-- ----------img_background_transition----------- -->
+   <div class="box08">
+    <div class="box088">box08_text</div>
+   </div>
+  <!-- ----------img_background_up_transition----------- -->
+   <div class="box09">
+    <div class="box09_img">
+      <img src="./images/img_02.jpg" alt="사이즈조절 이미지">
+    </div>
+   </div>
+<!-- /* ----------height,width고정_transition----------- */ -->
+    <div class="box10">
+     <div class="box10_img">
+      <img src="./images/img_02.jpg" alt="사이즈조절 이미지">
+     </div>
+    </div>
+    <!-- /* ----------_scale_transition----------- */  -->
+     <div class="box11">
+      <div class="box111"></div>
+    </div>
+    <!-- /* ----------flip_transition----------- */  -->
+  </body>
+  </html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스타일 시트</title>
+  <style>
+    /* 내부스타일시트=헤드 안에 작성 */
+    h3 {
+      font-style: italic;
+      color: blue;
+    }
+    .title {
+      color: red;
+      text-decoration: underline;
+    }
+    p {
+      font-size: 32px;
+    }
+    /* header {
+      font-size: 50px;
+      background-color: yellow;
+    } */
+     #header {
+      width: 1080px; height: 200px;
+      background-color: yellow;
+      font-size: 50px;
+      text-align: center;
+      line-height: 200px;
+      margin: 0 auto;
+     }
+  </style>
+</head>
+<body>
+  <h3><i><font color="blue">파란색 기울임</font></i></h3>
+  <h3><i><font color="blue">첫번째 제목</font></i></h3>
+  <h3>두번째 제목</h3>
+  <h3 class="title">세번째 제목</h3>
+
+  <p class="title">스타일 시트 연습</p>
+
+  <p class="font">스타일 시트 연습2</p>
+  <p style="font-size: 12px; color: red;">스타일 시트 연습3</p>
+  <!-- 인라인스타일 시트=주로 footer처럼 한번만 쓰일때 -->
+  <p>스타일 시트 연습4</p>
+
+  <header id="header">홈페이지 헤더영역입니다.</header>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>content_menu02</title>
+  <style>
+    *{margin: 0; padding: 0;}
+    li{list-style: none;}
+    .gnb_01{
+      width: 1000px; height: 50px;
+      margin: 0 auto;
+    }
+    /* .gnb_01 ul{} */
+    .gnb_01 ul li{
+      width: 200px; height: 50px;
+      margin: 0 auto;
+      background-color: black;
+      color: aliceblue;
+      text-align: center;
+      line-height: 50px;
+      float: left;
+      cursor: pointer;
+    }
+    /* .gnb_01 ul{}
+    .gnb_01 ul li{} */
+    /* /.gnb_01 ul li li */
+    /* 이건 모든 ul 아래의 li 으미ㅣ */
+    /* .gnb_01>ul>li{} 이렇게 하면 바로 자기 자식 지정*/
+    /* .gnb_01 ul li ul li{} */
+    .gnb_01>ul>li:hover{
+      background-color: #ccc;
+    }
+    /* ------------------- 서브 메뉴 ------------------- */
+  .gnb_01 ul li ul{
+    width: 1000px;
+    /* 부모ul에 사이즈를 주면 자식li가 그 크기에 맞게 가로정렬됨 */
+  }
+  .gnb_01 ul li.menu04,
+  .gnb_01 ul li.menu05{
+    position: relative;
+  }
+  .gnb_01 ul li.menu04 ul{
+    position: absolute;
+    left: -300px; top: 50x;
+  }
+  .gnb_01 ul li.menu05 ul{
+    position: absolute;
+    top: 50px; left: -300px;
+  }
+    .gnb_01 ul li li{
+      display: none;
+    }
+    .gnb_01 ul li:hover li{
+      display: block;
+      width: 100px;
+    }
+    .gnb_01 ul li li:hover {
+      color: red;
+      font-weight: bold;
+    }
+    /* <!-- ------------------full_down_menu------------------> */
+    #chk_menu{display: none;}
+    /* 체크박스 자체를 보이지않겠다=열기닫기 버튼을 쓰겠다. */
+    #chk_menu:checked ~ .gnb .menu_list{display: block;}
+    #chk_menu ~ .gnb .menu_list{display: none;}
+    /* 체크가 되면 보이고  -경로는 항상 자기-형제 이런식으로*/
+    #chk_menu ~ .gnb .gnb_box .btn_open{display: block;}
+    #chk_menu ~ .gnb .gnb_box .btn_close{display: none;}
+    /* =체크안됐을때 */
+    #chk_menu:checked ~ .gnb .gnb_box .btn_open{display: none;}
+    #chk_menu:checked ~ .gnb .gnb_box .btn_close{display: block;}
+    /* =체크됐을때 */
+    .gnb{
+      width: 1050px;
+      /* 높이는 생략 */
+      margin: 50px auto;
+    }
+    .gnb .gnb_box{
+      /* width: 1050px; 또는*/
+      /* width: 100%; 생략가능*/
+      height: 50px;
+    }
+    /* block tag는 자식과 부모와 사이즈가 같음 자식과 부모의 높이를 잘 잡아주면 float사용해도 자리 잘 잡힘 */
+    .gnb .gnb_box label{
+      width: 50px; height: 50px;
+      background-color: #ccc;
+      color: skyblue;
+      text-align: center;
+      line-height: 50px;
+      float: left;
+    }
+    .gnb .gnb_box .gnb_menu{
+      float: left;
+    }
+    .gnb .gnb_box .gnb_menu li{
+      width: 200px; height: 50px;
+      background-color: aliceblue;
+      color:aqua;
+      text-align: center;
+      line-height: 50px;
+      float: left;
+    }
+    .gnb .menu_list{
+      /* width: 1050px;생략 */
+      height: 300px;
+      border: 1px solid black; box-sizing: border-box;
+    }
+  </style>
+
+</head>
+<body>
+  <nav class="gnb_01">
+    <ul>
+      <li>menu01
+      <ul>
+        <li>menu01-1</li>
+        <li>menu01-2</li>
+        <li>menu01-3</li>
+        <li>menu01-4</li>
+        <li>menu01-5</li>
+      </ul>
+      </li>
+      <li>menu02
+        <ul>
+          <li>menu02-1</li>
+          <li>menu02-2</li>
+          <li>menu02-3</li>
+          <li>menu02-4</li>
+          <li>menu02-5</li>
+        </ul>
+      </li>
+      <li>menu03
+        <ul>
+          <li>menu03-1</li>
+          <li>menu03-2</li>
+          <li>menu03-3</li>
+          <li>menu03-4</li>
+          <li>menu03-5</li>
+        </ul>
+      </li>
+      <li class="menu04">menu04
+        <ul>
+          <li>menu04-1</li>
+          <li>menu04-2</li>
+          <li>menu04-3</li>
+          <li>menu04-4</li>
+          <li>menu04-5</li>
+        </ul>
+      </li>
+      <li class="menu05">menu05
+        <ul>
+          <li>menu05-1</li>
+          <li>menu05-2</li>
+          <li>menu05-3</li>
+          <li>menu05-4</li>
+          <li>menu05-5</li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+  <input type="checkbox" id="chk_menu">
+  <!-- 아이디는 기능. 클래스는 스타일을 받음 -->
+  <nav class="gnb">
+   <div class="gnb_box"> 
+   <label for="chk_menu" class="btn_open">열기</label>
+   <label for="chk_menu" class="btn_close">닫기</label>
+   <ul class="gnb_menu">
+    <li>menu01</li>
+    <li>menu02</li>
+    <li>menu03</li>
+    <li>menu04</li>
+    <li>menu05</li>
+   </ul>
+   </div>
+   <!-- 메뉴 상단바 ul.il를 감싸는div부모가 필요함 -->
+    <div class="menu_list">
+      <h1>menu_list</h1>
+    </div>
+  </nav>
+</body>
+</html> 

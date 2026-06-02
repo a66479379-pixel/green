@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>폼태그</title>
+</head>
+<body>
+  <form action="">
+  아이디 <input type="text" size="30" maxlength="20" autofocus placeholder="아이디를 입력해주세요!" required><br>
+    암  호 <input type="password" size="30" maxlength="20" placeholder="암호는 4글자에서 8글자로 입력" required><br>
+    메세지 <textarea rows="4" cols="100">주문 메세지를 입력하세요!</textarea>
+    <br><br>
+    성  별 <input type="radio" name="gender">남
+          <input type="radio" name="gender" checked>여<br>
+    <br><br>
+    관심분야 <input type="checkbox" checked>컴퓨터
+            <input type="checkbox"checked>영화
+            <input type="checkbox"checked>미술
+    <br><br>
+    <select>
+      <option>서울시</option>
+      <option selected>부산시</option>
+      <option>대구시</option>
+    </select>
+   <select size="3" multiple>
+      <option>서울시</option>
+      <option>부산시</option>
+      <option>대구시</option>
+      <option>서울시</option>
+      <option>부산시</option>
+      <option>대구시</option>
+    </select>
+    <br><br>
+    <input type="button" value="입력">
+    <input type="submit" value="완료">
+    <input type="reset" value="취소">
+    <br><br>
+    <button type="button">입력</button>
+    <button type="submit">완료</button>
+    <button type="reset">취소</button>
+    <br><br>
+    <fieldset>
+      <legend>필수입력사항</legend>
+      아이디 <input type="text" size="30" maxlength="20"><br>
+      암  호 <input type="password" size="30" maxlength="20"><br>
+    </fieldset>
+    <fieldset>
+      <legend>선택입력사항</legend>
+      관심분야 <input type="checkbox" checked>컴퓨터
+              <input type="checkbox"checked>영화
+              <input type="checkbox"checked>미술
+    </fieldset>
+    <input type="date"><br>
+    <input type="email"><br>
+    <input type="url"><br>
+    <input type="date"><br>
+    <input type="time"><br>
+    <input type="datetime"><br>
+    <input type="month"><br>
+    <input type="week"><br>
+    <input type="number" min="0" max="10" step="2"><br>
+    <input type="range"><br>
+    <input type="search"><br>
+    <input type="tel"><br>
+    <input type="color"><br>
+  </form>
+</body>
+</html> 

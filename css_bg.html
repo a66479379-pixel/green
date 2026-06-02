@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스타일_백그라운드</title>
+  <style>
+*{margin: 0; padding: 0;}
+
+section{
+  width: 1070px;
+  background-color: #eee;
+  margin: 0 auto;
+  margin-bottom: 50px;
+  overflow: hidden;
+}
+section div{
+  width: 260px; height: 260px;
+  border: 1px solid black; box-sizing: border-box;
+  float: left;
+  margin-right: 10px;
+}
+section div:last-child{margin-right: 0;}
+/* 박스 옆으로 붙이기 */
+.box_01{background-color: green;}
+.box_02{background-color: rgb(0, 255, 0);}
+.box_03{background-color: #00ff00;}
+.box_04{background-color: rgba(0, 255, 0, 0.5);}
+/* a=투명도= 0~1까지 표시가능 */
+/* 컬러 사용하는 4가지 방법, 색명과 rgb색이 다르기 때문에 #컬러번호사용 */
+  </style>
+</head>
+<body>
+  <section class="bg_01">
+    <div class="box_01">box_01</div>
+    <div class="box_02">box_02</div>
+    <div class="box_03">box_03</div>
+    <div class="box_04">box_04</div>
+  </section>
+  <!-- sextion.bg -->
+  <section class="bg_02">
+    <div class="box_05">box_05</div>
+    <div class="box_06">box_06</div>
+    <div class="box_07">box_07</div>
+    <div class="box_08">box_08</div>
+  </section>
+  <!-- section_bg_01 +tap 클래스 자동완성 -->
+</body>
+</html> 

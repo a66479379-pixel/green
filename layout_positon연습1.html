@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>포지션</title>
+  <style>
+#chk_popup {display: none;}
+/* ~의 의미는 형제 태그들 중에서 아해에 있는 태그(동생태그)
+=>같은 레벨의 아래쪽에 있는 태그 
+ 체크박스가 위에 있어야 함*/
+ #chk_popup:checked ~ .popup_box{display: none;}
+ .popup_box{
+  width: 500px; height: 550px;
+  background-color: yellow;
+  position: relative;
+  padding: 10px;
+ }
+ .popup_box .popup_img{
+  width: 500px; height: 500px;
+ }
+ .popup_box label{
+  display: block;
+  /* height: 30px;
+  float: right; */
+  position: absolute;
+  bottom: -30px; right: 10px;
+ }
+ /* label태그는 in-line tag라서 오른쪽 text-arighn 안먹힘 */
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="chk_popup">
+  <div class="popup_box">
+  <div class="popup_img">
+  <img src="./images/mountain_img.jpg" alt="팝업 이미지">
+   </div>
+   <label for="chk_popup">닫기</label>
+   <!-- label for은 아이디를 대신 받아서 기능함(class) -->
+  </div>
+ <section>
+  <div class="box_01">box_01</div>
+  <div class="box_02">box_02</div>
+  <div class="box_03">box_03</div>
+  <div class="box_04">box_04</div>
+ </section>
+</body>
+</html> 

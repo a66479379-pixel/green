@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>그외 선택자</title>
+</head>
+<style>
+/* input[type='text'] {
+  background-color: yellow;
+}
+input[type='password'] {
+  background-color: pink;
+} */
+.input {
+  width: 200px; height: 50px;
+}
+input:focus {
+  background-color: #ccc;
+}
+a{
+  text-decoration: none;
+  color: black;
+}
+a:hover{color: red; font-weight: bold;}
+/* a:hover {color: red; font-weight: bold;}
+a:visited {color: black;}
+a:link {color: black;} visited, link 거의 안씀
+a:active {color: yellow;} active 버튼에 종종 적용*/
+</style>
+<body>
+  아이디 : <input type="text" class="input"><br>
+  암호 : <input type="password" class="input"><br>
+<a href="http://www.naver.com">naver</a><br>
+<!-- a 태그는 인라인태그이므로 줄바꾸기 위해서 br태그를 사용해야만 한다 -->
+<a href="http://www.daum.net">daum</a><br>
+<a href="http://www.nate.com">nate</a>
+</body>
+</html> 

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스타일시트 박스</title>
+  <style>
+div, span{
+  background-color: #ccc;
+  width: 200px; height: 100px;
+  margin: 10px;
+  /* block요소는 width와 height를 조절할 수 있지만, inline요소는 width와 height를 조절할 수 없습니다. inline요소는 텍스트의 흐름에 따라 크기가 자동으로 조절되며, width와 height 속성이 적용되지 않습니다. 대신, inline요소의 크기를 조절하려면 padding과 margin을 사용하여 요소의 내부 여백과 외부 여백을 조절할 수 있습니다. 또한, display: inline-block;을 사용하여 inline요소를 block요소처럼 취급하여 width와 height를 조절할 수도 있습니다. */ 
+  padding: 10px;
+}
+section{
+  width: 1000px;
+  margin: 50px;
+  background-color: yellow;
+  overflow: hidden;
+  /* display: none; */
+  /* display: none;은 요소를 화면에서 완전히 숨기는 것을 의미합니다. 가장 큰 특성이 보이고 안보이고임.
+  1.눈에 보이고
+  block, inline, inline-block, flex, grid 등등
+  2.안보이고 none
+  block: float => 아래 콘텐츠가 위로 올라오는 오류를 없애기 위해 부모 태그에 overflow: hidden;을 적용
+  이 경우, section 요소는 페이지에 존재하지만, 사용자에게는 보이지 않게 됩니다. display: none;을 사용하면 요소가 문서의 흐름에서 완전히 제거되므로, 이후에 나오는 요소들은 section 요소가 차지하던 공간을 차지하게 됩니다. display: none;은 요소를 숨기는 가장 간단한 방법 중 하나이며, 자바스크립트를 사용하여 동적으로 요소를 보여주거나 숨길 때 자주 사용됩니다. */
+
+  /* overflow 속성은 요소의 콘텐츠가 요소의 크기를 초과할 때 어떻게 처리할지를 지정하는 속성입니다. overflow: hidden;은 요소의 콘텐츠가 요소의 크기를 초과할 때 초과된 부분을 숨기는 것을 의미합니다. 이 경우, section 요소의 크기가 1000px로 설정되어 있지만, 내부에 있는 div 요소들이 float: left;로 설정되어 있기 때문에 section 요소의 높이가 자동으로 조절되지 않습니다. overflow: hidden;을 사용하면 section 요소의 높이가 내부 콘텐츠에 맞게 자동으로 조절되어 레이아웃이 깨지지 않도록 할 수 있습니다. */
+}
+div{
+  /* float: left; */
+  display: inline-block;
+  /* float 속성은 요소를 왼쪽 또는 오른쪽으로 띄워서 배치하는 데 사용됩니다. float: left;는 요소를 왼쪽으로 띄우는 것을 의미합니다. 이 경우, div 요소들이 왼쪽으로 정렬되어 나란히 배치됩니다. float 속성을 사용하면 요소가 문서의 흐름에서 벗어나게 되므로, 이후에 나오는 요소들은 float된 요소의 옆에 배치됩니다. 부모에 overflow: hidden;을 적용해야 합니다. 만약 div만 사용하면 overflow: hidden;을 적용할 수 없어서 레이아웃이 깨집니다. */
+}
+span{
+  display: block;
+  float: right;
+ /* 절대정렬은 아님 */
+}
+ul li{
+  list-style: none;
+  background-color: #ccc;
+  /* width: 100px; */
+  text-align: center;
+  /* float: left; */
+  /* inline -block이랑 float는 같이 못씀, float는 block요소로 만들어버림, 그래서 width와 height조절 가능 */
+  margin: 5px;
+  padding: 5px 30px;
+  /* 안정적인 크기의 여백 */
+  display: inline-block;
+  /* width랑 height조절 가능, margin과 padding을 사용하여 크기를 조절할 수 있습니다. inline-block은 block요소처럼 취급하지만 inline요소의 특성을 유지합니다. */
+}
+#chk ~ .popup{display: block;}
+/* 백그라운드 위아래 크기 주기위해 display: block;으로 바꿔줌 */
+#chk:checked ~ .popup{display: none;}
+.popup{
+  width: 500px; height: 500px;
+}
+/* 이렇게 하면 popup닫힐때 사라지는 속성 display로 줌 */
+  </style>
+</head>
+<body>
+  <section>
+  <div>block요소1</div>
+  <div>block요소2</div>
+  <div>block요소3</div>
+  <div>block요소4</div>
+  <!-- 버튼은 블럭으로, width와 height를 조절할 수 있습니다. -->
+  </section>
+
+  <section>
+    <span>inline요소1</span>
+    <span>inline요소2</span>
+    <span>inline요소3</span>
+    <span>inline요소4</span>
+    <!-- 텍스트 속성, 줄마다 자간이 들어감,자기 사이즈만큼 비쥐컬러들어감, inline요소는 텍스트의 흐름에 따라 크기가 자동으로 조절되며, width와 height 속성이 적용되지 않습니다. 대신, inline요소의 크기를 조절하려면 padding과 margin을 사용하여 요소의 내부 여백과 외부 여백의 좌우만을 조절할 수 있습니다-->
+  </section>
+
+  <ul>
+    <li>login</li>
+    <li>join</li>
+    <li>search</li>
+    <li>site_map</li>
+  </ul>
+
+  <input type="checkbox" id="chk">
+  <div class="popup">나는 팝업입니다.</div>
+
+</body>
+</html> 

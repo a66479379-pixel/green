@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>넷플릭스 애니메이션</title>
+<style>
+  #chk ~ .popup{display: block;}
+  #chk:checked ~ .popup{display: none;}
+  .popup{
+    width: 300px; height: 100px;
+    background-color: skyblue;
+    text-align: center;
+    line-height: 100px;
+    margin: 0 auto;
+    }
+</style>
+</head>
+
+<header><b>넷플릭스 애니메이션 추천작</b></header>
+<hr color="orange">
+<form action="">
+  아이디 <input type="text">
+  비밀번호 <input type="password">
+  <br><br>
+   성별  <input type="radio" name="gender"> 남 <input type="radio" name="gender" checked> 여 <br>
+  <br><br>
+   관심장르<br>
+    <input type="checkbox" checked>  판타지 <br>
+    <input type="checkbox" checked>  액션 <br>
+    <input type="checkbox" checked>  로맨스 <br>
+    <textarea name="" id="">관심 장르를 작성해주세요!</textarea><br>
+    <input type="text" rows="4" cols="100">
+</form>
+
+<body>
+  <input type="checkbox" id="chk">
+<div class="popup">나는 팝업입니다.</div>
+</body>
+</html>

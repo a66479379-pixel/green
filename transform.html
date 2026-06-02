@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>transform</title>
+  <style>
+     /* --------------------------default_setting-------------------------- */
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+    img{display: block; width: 100%; height: auto;}
+     /* -------------------------- transform -------------------------- */
+      section{
+        width: 860px; height: 200px;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+      }
+      div{
+        width: 200px; height: 200px;
+        background-color: yellow;
+      }
+
+      .translate{overflow: hidden;}
+      .tr02 img{transform: translate(10px, 10px);}
+      /* x,y축 이동 */
+      .tr03 img{transform: translateX(-10px);}
+      .tr04 img{transform: translateY(-10px);}
+    /* <!-- ------------transrate----------- --> */
+      .ro02 {overflow: hidden;}
+      /* 회전되면서 튀어나가는 들썩거리는거 안보이게하기위해서, 뒤집기 */
+      .ro02 img{transform: rotate(30deg);}
+      .ro03 img{transform: rotateX(30deg);}
+      .ro04 img{transform: rotateY(30deg);}
+    /* <!-- ------rotate---------- --> */
+      .sc02{overflow: hidden;}
+      .sc02 img{transform: scale(1.2);}
+      .sc03 img{transform: scaleX(0.8);}
+      .sc04 img{transform: scaley(0.8);}
+      /* 가운데를 중심으로 확대 축소 */
+    /* <!-- ------scale---------- --> */
+      .skew div {overflow: hidden;}
+      /* 지금은 플렉스 걸어놔서 */
+      .sk02 img{transform: skew(30deg, 30deg);}
+      .sk03 img{transform: skewX(30deg, 30deg);}
+      .sk04 img{transform: skewY(30deg, 30deg);}
+      /* 버튼 살짝틀어서 사용할때 */
+    /* <!-- ------skew---------- --> */
+    </style>
+    </head>
+  <body>
+   <section class="translate">
+    <div class="tr01"><img src="./hyfresh/images/app_store.png" alt="트랜스레이트_이동"></div>
+    <div class="tr02"><img src="./hyfresh/images/app_store.png" alt="트랜스레이트_이동"></div>
+    <div class="tr03"><img src="./hyfresh/images/app_store.png" alt="트랜스레이트_이동"></div>
+    <div class="tr04"><img src="./hyfresh/images/app_store.png" alt="트랜스레이트_이동"></div>
+   </section>
+   <!-- ------------transrate----------- -->
+   <section class="rotate">
+    <div class="ro01"><img src="./images/codi_01.jpg" alt="로테이트_회전"></div>
+    <div class="ro02"><img src="./images/codi_01.jpg" alt="로테이트_회전"></div>
+    <div class="ro03"><img src="./images/codi_01.jpg" alt="로테이트_회전"></div>
+    <div class="ro04"><img src="./images/codi_01.jpg" alt="로테이트_회전"></div>
+   </section>
+   <!-- ------rotate---------- -->
+    <section class="scale">
+      <div class="sc01"><img src="./shisheido/shiseido_images/event_01.jpg" alt="스케일_사이즈"></div>
+      <div class="sc02"><img src="./shisheido/shiseido_images/event_01.jpg" alt="스케일_사이즈"></div>
+      <div class="sc03"><img src="./shisheido/shiseido_images/event_01.jpg" alt="스케일_사이즈"></div>
+      <div class="sc04"><img src="./shisheido/shiseido_images/event_01.jpg" alt="스케일_사이즈"></div>
+    </section>
+     <!-- ------scale---------- -->
+      <section class="skew">
+        <div class="sk01"><img src="./ridge/image/new_04.jpg" alt="스큐_비틀기"></div>
+        <div class="sk02"><img src="./ridge/image/new_04.jpg" alt="스큐_비틀기"></div>
+        <div class="sk03"><img src="./ridge/image/new_04.jpg" alt="스큐_비틀기"></div>
+        <div class="sk04"><img src="./ridge/image/new_04.jpg" alt="스큐_비틀기"></div>
+      </section>
+      <!-- ------skew---------- -->
+  </body>
+  </html>

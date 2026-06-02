@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스타일 선택자</title>
+  <link rel="stylesheet" href="./css/main.css">
+  <!-- 외부스타일 시트
+   class에 아무이름 넣어주고 css 새폴더 만들기
+   main.css파일 만들기
+   파일 안에 class 바꾸고 시픙ㄴ 스타일 작성
+   원본 파일로 돌아와서 타이틀아래에 링크로 외부스타일 시트 경로 넣어서 불러오기 -->
+<style>
+  /* 내부스타일 시트 */
+p{
+  color: blue;
+  font-size: 24px;
+}
+.test_01{
+  color: red;
+}
+.test_02{
+  color: green;
+}
+p,div{
+  font-weight: bold;
+}
+p a {
+  text-decoration: none;
+}
+/* p>a */
+p.event {
+  text-decoration: underline;
+}
+
+div.event {
+  text-decoration: line-through;
+}
+.event {
+  background-color: yellow;
+  }
+</style>
+</head>
+<body>
+  <p class="event">선택자 연습01</p>
+  <p class="test_02">선택자 연습02</p>
+  <p style="background-color: #ccc;">선택자 연습03</p>
+  <!-- 인라인스타일 시트 -->
+  <div class="test_01 event">선택자 연습04</div>
+  <div class="test_02">선택자 연습05</div>
+  <p><a href="#">선택자 연습06</a></p>
+  <a href="#">선택자 연습07</a>
+  <p><div><a href="#">선택자 연습08</a></div></p>
+  <div class="test_03">선택자 연습09</div>
+</body>
+</html> 

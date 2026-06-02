@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>폰트 패밀리</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Gamja+Flower&family=Google+Sans+Code:ital,wght,MONO@0,300,1;1,300,1&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<!-- 폰트적용 방법 01 링크 : 구글 폰트 get embed code font-awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<!-- 1.아이콘 링크걸어주는 방법: 폰트 어썸 css 링크 찾기-'폰트어썸 cdn에서 긁어서 link 태그안에 복붙'-->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Gaegu&display=swap');
+    @font-face {
+      font-family: "Roboto", sans-serif;
+      src: url(./font/Roboto/Roboto-Italic-VariableFont_wdth\,wght.ttf);
+    }
+    /* 2.외부파일 형식= 올릴때 같이 기재-개발자가 개발 
+    css에서 사용하는 코드 가져오기 * 3번보다는2,3이 빠름*/
+div {
+  font-size: 32px;
+}
+.font_01 {
+  font-family: 궁서체, 바탕체, serif;
+}
+.font_02 {
+  font-family: "Google Sans Code", monospace;
+}
+ /* font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+  "MONO" 1; 노멀일땐 지워도 됨*/
+.font_03 {
+  font-family: "Google Sans Code", monospace;
+}
+.font_04 {
+  font-family: "Gaegu", sans-serif;
+}
+.font_05 {
+ font-family: "Roboto", sans-serif;
+}
+.font_06 {
+  font-size: 32px;
+  color: #999;
+}
+  </style>
+</head>
+<body>
+  <div class="font_01">폰트패밀리 연습1</div>
+  <div class="font_02">폰트패밀리 연습2</div>
+  <div class="font_03">폰트패밀리 연습3</div>
+  <div class="font_04">폰트패밀리 연습4</div>
+  <div class="font_05">폰트패밀리 연습5</div>
+  <!-- /* 구글 폰트에서 폰트 적용할때 */ -->
+  <i class="fa-solid fa-house font_06"></i>
+  <i class="fa-solid fa-circle-user font_06"></i>
+  <i class="fa-regular fa-backward"></i>
+  <!-- /* 폰트 어썸에서 아이콘 가져올때 */   -->
+</body>
+</html> 

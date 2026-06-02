@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스탕리 시트 텍스트스타일</title>
+  <style>
+p{
+  text-indent: 16px;
+  text-align: justify;
+  /* text-align을 justify로 설정하면 텍스트가 양쪽 정렬되어 보입니다. 이때 텍스트의 줄 간격이 일정하지 않을 수 있습니다. 줄 간격을 일정하게 유지하려면 line-height 속성을 사용하여 줄 간격을 조절할 수 있습니다. */
+  line-height: 24px;
+}
+div{
+  width: 300px;height: 50px;
+  background-color: #ccc;
+  text-align: center;
+  /* vertical-align: middle; */
+  line-height: 50px;
+}
+/* -16px은 들여쓰기의 반대인 내어쓰기입니다. 들여쓰기와 내어쓰기는 음수값으로도 설정할 수 있습니다. 내가 사용한 글꼴 크기에서 높이는 120~150%가 가독성 딱 좋음*/
+/* vertical align은 인라인 요소에만 적용됩니다. div는 블록 요소이므로 vertical-align이 적용되지 않습니다. div 안의 텍스트를 수직으로 가운데 정렬하려면 line-height를 div의 높이와 같게 설정하거나, display: flex와 align-items: center를 사용할 수 있습니다. 또는 margin과 padding을 사용해서*/
+  </style>
+</head>
+<body>
+    <h3>What is Lorem Ipsum?</h3>
+  <p>
+Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+&nbsp; Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+  </p>
+  <div>버튼</div>
+</body>
+</html> 

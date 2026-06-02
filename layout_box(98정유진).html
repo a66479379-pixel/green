@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>menu_041</title>
+  <style>
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+     /* --------------------------default_setting-------------------------- */
+     /* -------------------------- common -------------------------- */
+     .mb{margin-bottom: 50px;}
+     /* -------------------------- header -------------------------- */
+     /* .header_outer{} */
+      /* border: 1px solid black; */
+      /* width: 1070px; */
+      /* background-color: #ccc; */
+     .header{
+     width: 1070px;
+     margin: 0 auto;
+     background-color: aqua; 
+     }
+     .header_outer .header .gnb_top{
+      overflow: hidden;
+     }
+     .header_outer .header .gnb_top ul{float: right;}
+     .header_outer .header .gnb_top ul li{
+      display: inline-block;
+      /* border: 1px solid black; box-sizing: border-box; */
+      font-size: 12px;
+      padding: 0 5px;
+     }
+     .logo{
+      width: 90px; height: 90px;
+      margin: 10px auto;
+      background-color: #ccc;
+      text-align: center;
+      line-height: 90px;
+     }
+     .header_outer .gnb_bottom{
+      overflow: hidden;
+      width: 1070px;
+      background-color: #ccc;
+      margin: 0 auto;
+    }
+     .gnb_bottom ul{
+      width: 1070px;
+      float: left;
+      margin-left: 15px;
+     }
+     .gnb_bottom ul li:last-child{margin-right: 0px;}
+     .gnb_bottom ul li{
+      width: 140px; height: 50px;
+      border: 1px solid black; box-sizing: border-box;
+      margin: 0 auto;
+      margin-right: 10px;
+      text-align: center;
+      line-height: 50px;
+      float: left;
+     }
+     /* -------------------------- visual_main -------------------------- */
+     .visual_main{
+      width: 100%;
+      background-color: #ccc;
+     }
+     .visual_main div{
+      width: 1070px; height: 300px;
+      background-color: #bbb;
+      font-size: 40px;
+      text-align: center;
+      line-height: 300px;
+      margin: 0 auto;
+     }
+      /* -------------------------- main -------------------------- */
+       .main{
+        width: 1070px;
+        margin: 0 auto;
+        background-color: #ccc;
+      }
+      /* -------------------------- main_event -------------------------- */
+      .event{
+        /* width: 1070px; */
+        background-color: #bbb;
+        overflow: hidden;
+      }
+      .event .event_01{
+        width: 530px; height: 530px;
+        margin: 0 auto;
+        margin-right: 10px;
+        background-color: #bbb;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+      }
+      .event .event_02 div{
+        width: 530px; height: 260px;
+        margin: 0 auto;
+        background-color: #bbb;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+      }
+      .event .event_02 div:first-child{margin-bottom: 10px;}
+      /* -------------------------- main_product -------------------------- */
+      .product{
+        overflow: hidden;
+        background-color: #bbb;
+        width: 1070px;
+      }
+      .product .product_01{
+        width: 530px; height: 530px;
+        margin-right: 10px;
+        /* border: 1px solid black; box-sizing: border-box; */
+        float: left;
+      }
+      .product .product_01 div{
+        width: 530px; height: 260px;
+        background-color: green;
+      }
+      .product .product_01 .product_011 div,
+      .product .product_01 .product_012 div{
+        width: 260px; height: 260px;
+        background-color: yellow;
+        float: left;
+      }
+      .product .product_01 div {margin-bottom: 10px;}
+      .product .product_01 .product_011 div:first-child,
+      .product .product_01 .product_012 div:first-child 
+      {margin-right: 10px;}
+
+      .product .product_02{
+        width: 530px; height: 530px;
+        background-color: #bbb;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+      }
+      /* -------------------------- wide_banner -------------------------- */
+      .wide_banner{
+        width: 100%; height: 300px;
+        background-color: #ccc;
+        font-size: 40px;
+        font-weight: bolder;
+        text-align: center;
+        line-height: 300px;
+      }
+      /* <!--------------------- instar ---------------------> */
+      /*.instar{}=mb */
+      
+      .instar1{
+        width: 1070px;
+        background-color: #ccc;
+        margin: 0 auto;
+      }
+      .instar .best,
+      .instar .in{
+        width: 1070px;
+        margin: 0 auto;
+        overflow: hidden;
+      }
+      .instar .best{margin-bottom: 10px;}
+      .instar .best .best_01{
+        width: 350px; height: 350px;
+        /* background-color: aqua; */
+        margin-right: 10px;
+        float: left;
+      }
+      .instar .best .best_02 .best_011 div{margin-bottom: 10px;}
+      .instar .best .best_02 .best_011 div,
+      .instar .best .best_02 .best_012 div{
+        width: 170px; height: 170px;
+        border: 1px solid black; box-sizing: border-box;
+        margin-right: 10px;
+        float: left;
+      }
+      .instar .best .best_02 .best_011 div:last-child,
+      .instar .best .best_02 .best_012 div:last-child
+      {margin-right: 0;}
+      .best_02 {background-color: #bbb; width: 710px; height: 350px; float: left;}
+      .instar .instar1 .in {
+        background-color: #bbb;
+      }
+      .instar .in{
+        width: 1070px;
+      }
+      .instar .in div{
+        width: 170px;height: 170px;
+        border: 1px solid black;box-sizing: border-box;
+        margin-right: 10px;
+        float: left;
+      }
+       .instar .in div:nth-child(6),
+       .instar .in div:nth-child(12){
+        margin-right: 0px;
+       }
+      /* <!----------------- footer -----------------> */
+      .footer{
+        width: 100%;
+        background-color: #bbb;
+      }
+      .footer1{
+        width: 1070px;
+        background-color: #ccc;
+        overflow: hidden;
+        margin: 0 auto;
+      }
+      .footer_01{
+        width: 170px; height: 170px;
+        border: 1px solid black; box-sizing: border-box;
+        margin-right: 10px;
+        float: left;
+      }
+      .footer_02{
+        width: 890px; height: 170px;
+        border: 1px solid black; box-sizing: border-box;
+        float: left;
+      }
+    </style>
+    </head>
+  <body>
+    <div class="header_outer mb">
+      <header class="header">
+        <nav class="gnb_top">
+          <ul>
+            <li>Login</li>
+            <li>Join</li>
+            <li>Search</li>
+            <li>Site_map</li>
+          </ul>
+          <!-- gnb_top -->
+        </nav>
+        <div class="logo">logo</div>
+         <nav class="gnb_bottom">
+        <ul>
+          <li>만 0-2세 추천</li>
+          <li>만 0-5세 추천</li>
+          <li>육아 필수템</li>
+          <li>주문조회</li>
+          <li>배송조회</li>
+          <li>커뮤니티</li>
+          <li>마이 페이지</li>
+        </ul>
+      </nav>
+      <!-- gnb_top -->
+      </header>
+    </div>
+    <!----------------- visual_main ----------------->
+    <section class="visual_main mb">
+      <div>visual_main</div>
+    </section>
+    <!----------------- main ----------------->
+    <!----------------- main_event ----------------->
+    <section class="main">
+    <section class="event mb">
+      <div class="event_01">event_01</div>
+      <div class="event_02">
+        <div>event_02</div>
+        <div>event_03</div>
+      </div>
+    </section>
+     <!----------------- main_product ----------------->
+       <section class="product mb">
+      <div class="product_01">
+        <div class="product_011">
+        <div>product_01</div>
+        <div>product_02</div>
+        </div>
+        <div class="product_012">
+        <div>product_03</div>
+        <div>product_04</div>
+      </div>
+      </div>
+      <div class="product_02">product_05</div>
+     </section>
+    </section>
+    <!----------------- wide_banner ----------------->
+    <div class="wide_banner mb">wide_banner</div>
+    <!----------------- instar ----------------->
+    <section class="instar mb">
+      <section class="instar1">
+              <section class="best">
+        <div class="best_01"> 
+        </div>
+        <div class="best_02">
+          <div class="best_011">
+            <div>best_01</div>
+            <div>best_02</div>
+            <div>best_03</div>
+            <div>best_04</div>
+          </div>
+          <div class="best_012">
+            <div>best_05</div>
+            <div>best_06</div>
+            <div>best_07</div>
+            <div>best_08</div>
+          </div>
+        </div>
+      </section>
+      <section class="in">
+        <div>in_01</div>
+        <div>in_02</div>
+        <div>in_03</div>
+        <div>in_04</div>
+        <div>in_05</div>
+        <div>in_06</div>
+        <div>in_07</div>
+        <div>in_08</div>
+        <div>in_09</div>
+        <div>in_10</div>
+        <div>in_11</div>
+        <div>in_12</div>
+      </section>
+      </section>
+    </section>
+    <!----------------- footer ----------------->
+    <section class="footer">
+      <section class="footer1">
+      <div class="footer_01">logo</div>
+      <div class="footer_02">copyright</div>
+    </section>
+    </section>
+  </body>
+  </html>

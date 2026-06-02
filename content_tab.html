@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>content_tab</title>
+  <style>
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+    .main{
+      /* margin: 0 auto; */
+      text-align: center;
+    }
+    .tab_box{
+      overflow: hidden;
+      /* border: 1px solid black; */
+      width: 1070px; height: 514px;
+    }
+    #chk_01, #chk_02, #chk_03, #chk_04, #chk_05 {display: none;}
+
+    #chk_01:checked ~ .tab_box .img_box .img_01 {display: block;}
+    #chk_02:checked ~ .tab_box .img_box .img_02 {display: block;}
+    #chk_03:checked ~ .tab_box .img_box .img_03 {display: block;}
+    #chk_04:checked ~ .tab_box .img_box .img_04 {display: block;}
+    #chk_05:checked ~ .tab_box .img_box .img_05 {display: block;}
+
+    #chk_01:hover ~ .tab_box .label_box label:nth-child(1),
+    #chk_02:hover ~ .tab_box .label_box label:nth-child(2),
+    #chk_03:hover ~ .tab_box .label_box label:nth-child(3),
+    #chk_04:hover ~ .tab_box .label_box label:nth-child(4),
+    #chk_05:hover ~ .tab_box .label_box label:nth-child(5)
+    {color: brown; border-top: 1px solid black;}
+
+    .tab_box .img_box{
+      /* display: none; */
+      width: 530px; height: 500px;
+      /* border: 1px solid black; */
+      float: left;
+    }
+    .tab_box .img_box div{
+     width: 530px; height: 500px;
+     /* border: 1px solid black; */
+     text-align: center;
+     line-height: 500px;
+     display: none; 
+    }
+    .tab_box .label_box{
+      float: right;
+    }
+    .tab_box .label_box label{
+      display: block;
+      width: 530px; height: 100px;
+      
+      /* background-color: antiquewhite; */
+      /* text-align: left; */
+      /* line-height: 100px; */
+      border-top: 1px solid #ccc;
+    }
+    .tab_box .label_box label:nth-child(5){
+      /* border-bottom: 1px solid #ccc; */
+    }
+    /* #chk_01:hover ~ .tab_box .label_box label:nth-child(1){
+      color: brown; */
+    </style>
+    </head>
+  <body>
+    <h1 class="main">나라별 수도의 아름다운 순간들</h1>
+    <input type="radio" name="tab" id="chk_01" checked>
+    <input type="radio" name="tab" id="chk_02">
+    <input type="radio" name="tab" id="chk_03">
+    <input type="radio" name="tab" id="chk_04">
+    <input type="radio" name="tab" id="chk_05">
+      <section class="tab_box">
+      <div class="label_box">
+        <label for="chk_01">대한민국<br>df</label>
+        <label for="chk_02">호주</label>
+        <label for="chk_03">뉴질랜드</label>
+        <label for="chk_04">파리</label>
+        <label for="chk_05">일본</label>
+      </div>
+
+      <div class="img_box">
+        <div class="img_01" >
+          <img src="./images/korea.jpg" alt="서울" width="530x" height="514px">
+        </div>
+        <div class="img_02">
+          <img src="./images/australia.jpg" alt="호주" width="530px" height="514px">
+        </div>
+        <div class="img_03">
+          <img src="./images/newziland.jpg" alt="뉴질랜드" width="530px" height="514px">
+        </div>
+        <div class="img_04">
+          <img src="./images/paris.jpg" alt="파리" width="530px" height="514px">
+        </div>
+        <div class="img_05">
+          <img src="./images/japan.jpg" alt="일본" width="530px" height="514px">
+        </div>
+      </div>
+    </section>
+  </body>
+  </html>

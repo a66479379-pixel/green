@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <style>
+     /* --------------------------default_setting-------------------------- */
+    * {margin: 0; padding: 0;}
+    li{list-style: none;}
+    a{color: black; text-decoration: none;}
+
+    .box_01{
+      width: 100px; height: 100px;
+      background-color: #ccc;
+      border: 1px solid black;
+      text-align: center;
+      line-height: 100px;
+      animation-name: ani_01;
+      animation-duration: 3s;
+      animation-iteration-count: infinite;
+    }
+    /* 애니메이션 이름잡고 시간작고
+    프레임 걸기=마우스호버시 이런건 못검*/
+    @keyframes ani_01{
+      0%{background-color: #ccc;}
+      50%{background-color: yellow;}
+      100%{background-color: #ccc;}
+    }
+    .box_02{
+      width: 100px; height: 100px;
+      background-color: red;
+      border-radius: 0;
+      animation-name: ani_02;
+      animation-duration: 3s;
+      animation-iteration-count: infinite;
+      text-align: center;
+      line-height: 100px;
+    }
+    @keyframes ani_02{
+      0%{border-radius: 0;}
+      50%{border-radius: 50%;}
+      100%{border-radius: 0;}
+    }
+    .box_03{
+      width: 100px; height: 100px;
+      background-color: #ccc;
+      border: 1px solid black;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 100px;
+      position: absolute;
+      top: 1000px; left: 0;
+      animation: ani_03 3s infinite;
+    }
+    @keyframes ani_03{
+      0%{left: 0;}
+      50%{left: 500px;}
+      100%{left: 0;}
+    }
+    .box_04{
+      width: 100px; height: 100px;
+      background-color: #ccc;
+      border: 1px solid black;
+      border-radius: 50%;
+      text-align: center;
+      line-height: 100px;
+      position: absolute;
+      top: 1200px; left: 0;
+      animation-name: ani_04;
+      animation-duration: 3s;
+      animation-direction: alternate;
+      animation-iteration-count: infinite;
+    }
+    @keyframes ani_04{
+      0%{left: 0;}
+      100%{left: 500px;}
+    }
+    /* 돌아오는 왼쪽0=0%{left: 0;}
+      50%{left: 500px;}
+      100%{left: 0;}(시간계산 갔다왔다 총3초)이렇게 3개다시 안줘도 위에 animation-direction: alternate;이거줘도 다시 돌아옴(시간계산왔다갔다 각자3초임)  */
+      .box_05{
+       width: 200px; height: 100px;
+       border: 1px solid black;
+       text-align: center;
+       line-height: 100px;
+       position: absolute;
+       top: 30px; right: 50px;
+       animation: ani_05 1.5s infinite;
+      }
+      @keyframes ani_05{
+        0%{top: 30px;}
+        50%{top: 40px;}
+        100%{top: 30px;}
+      }
+      .box_06{
+        width: 100px; height: 100px;
+        background-color: blue;
+        color: white;
+        text-align: center;
+        line-height: 100px;
+        opacity: 1;
+        animation: ani_06 1.5s infinite;
+      }
+      @keyframes ani_06{
+        0%{opacity: 1;}
+        20%{opacity: 1;}
+        21%{opacity: 0;}
+        50%{opacity: 0;}
+        51%{opacity: 1;}
+        71%{opacity: 1;}
+        72%{opacity: 0;}
+        100%{opacity: 0;}
+      }
+      /* 깜박이는 액션(스르르없애고)=변하는 트위닝시간을 1%같이 짧게 주면됨(또는 시간조절로)*/
+      .box_07{
+        width: 300px; height: 300px;
+        background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천1.jpg);
+        background-size: cover;
+        animation: ani_07 5s infinite;
+      }
+      @keyframes ani_07{
+        0%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천1.jpg);}
+        20%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천1.jpg);}
+        35%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천3.PNG);}
+        55%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천3.PNG);}
+        70%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세추천.PNG);}
+        90%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세추천.PNG);}
+        100%{background-image: url(./animation/UI경쟁사_옷_이미지/0-2세_추천1.jpg);}
+      }
+      /* 항상 100%에서는 처음 자기자신을 줘야 확바뀌는게 없이 연결됨 */
+      .box_07:hover{animation-play-state: paused;}
+
+      .frame{
+        width: 900px; height: 300px;
+        overflow: hidden;
+        margin: 50px 0;
+        position: relative;
+      }
+      /* 프레임 키워서 보이는 이미지 3개되면 바디에 이미지 갯수3개 늘려줘야함  */
+      /* 프레임 키워서 보이는 이미지 4개되면 바디에 이미지 갯수4개 늘려줘야함  */
+      .frame ul{
+        width: 2100px;
+        position: absolute;
+        top: 0; left: 0;
+        animation: rolling 8s infinite;
+      }
+      .frame ul:hover{animation-play-state: paused;}
+      @keyframes rolling{
+        0%{left: 0;}
+        15%{left: 0;}
+        25%{left: -300px;}
+        40%{left: -300px;}
+        50%{left: -600px;}
+        65%{left: -600px;}
+        75%{left: -900px;}
+        90%{left: -900px;}
+        100%{left: -1200px;}
+      }
+      /* 키프레임이랑 이미지 갯수랑 관계없음 */
+      .frame ul li{
+        width: 300px; height: 300px;
+        float: left;
+      }
+      .frame ul li img{
+        width: 100%;
+      }
+    /* 키프레임 애니메이션은 사이과정을 자동으로 생성해줌 */
+     /* --------------------------  -------------------------- */
+    </style>
+    </head>
+  <body>
+    <div class="box_01">box_01</div>
+    <div class="box_02">box_02</div>
+    <div class="box_03">box_03</div>
+    <div class="box_04">box_04</div>
+    <div class="box_05">box_05</div>
+    <div class="box_06">box_06</div>
+    <div class="box_07"></div>
+
+    <div class="frame">
+      <ul>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천1.PNG" alt="이미지1"></li>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천2.PNG" alt="이미지2"></li>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천3.PNG" alt="이미지3"></li>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천4.PNG" alt="이미지4"></li>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천1.PNG" alt="이미지1"></li>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천2.PNG" alt="이미지2"></li>
+        <li><img src="./animation/UI경쟁사_옷_이미지/3-5세 추천3.PNG" alt="이미지3"></li>
+      </ul>
+    </div>
+  </body>
+  </html>
